@@ -19,14 +19,9 @@ class Pedido:
 
 
 class No:
-    """
-    Representa um nó da Lista Encadeada.
-    Cada nó guarda um objeto Pedido e um ponteiro para o próximo nó da fila.
-    """
 
     def __init__(self, pedido):
         self.pedido = pedido
-        # Começa apontando para None porque ainda não existe um nó depois dele
         self.proximo = None
 
 
@@ -127,7 +122,7 @@ class FilaPedidos:
         tempo_total = 0
 
         atual = self.inicio
-        
+
         while atual is not None:
             quantidade = quantidade + 1
             valor_total = valor_total + atual.pedido.valor
